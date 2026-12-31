@@ -14,3 +14,4 @@ jobs:
           channel: 'stable'
       - run: flutter pub get
       - run: flutter build apk --release
+# test workflow
